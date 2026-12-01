@@ -21,7 +21,7 @@ Example persona: an English Excel course creator with 200k subscribers who wants
 | Unreviewed-AI errors fixed by the proposed version | 3 function names that don't exist in Spanish Excel ("SLOOKUP"), 1 wrong error name ("N barra A" instead of #N/D), 1 translated channel name, 4 lines too long | — |
 | Reviewer edits on top of the proposal | 0 (proposals approved as-is) | — |
 | Page accessibility (axe, ES and EN, light and dark) | 0 violations · captioned videos | 0 |
-| Lighthouse mobile (local) | 83 · 100 · 100 · 100 | — |
+| Lighthouse mobile in production (ES and EN) | accessibility, best practices and SEO 100; performance 67–98 depending on load on the measuring machine (no JavaScript on the page) | — |
 | Tests | 14 (approval lock, log, pronunciation, contrast, SRT/VTT) | — |
 
 ### Not perfect yet (stated plainly)
