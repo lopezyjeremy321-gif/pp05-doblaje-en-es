@@ -1,0 +1,9 @@
+# PP05 · Doblaje EN→ES revisado por un nativo
+
+> EN→ES dubbing pipeline with a per-client glossary, line-by-line human review, a YouTube-ready audio track at -14 LUFS and synced subtitles.
+
+- [Español](https://pp05-doblaje-en-es.vercel.app/)
+- [English](https://pp05-doblaje-en-es.vercel.app/en/)
+- [Código](https://github.com/lopezyjeremy321-gif/pp05-doblaje-en-es)
+
+Contacto: jeremy@jeiperdservices.com. Solo inglés a español. Demo con canal ficticio.

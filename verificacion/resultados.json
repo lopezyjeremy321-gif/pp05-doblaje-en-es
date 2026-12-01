@@ -1,0 +1,45 @@
+{
+ "lufs_integrado": -14.0,
+ "lufs_meta": "-14 +-1",
+ "lufs_ok": true,
+ "desfase_ms": {
+  "frases_medidas": 12,
+  "mediana": 15,
+  "maximo": 50,
+  "meta_ms": 150,
+  "ok": true,
+  "metodo": "inicio de voz detectado por energía en la pista de voz aislada vs. inicio del subtítulo"
+ },
+ "desfase_whisper_ms": {
+  "frases_medidas": 12,
+  "mediana": 140,
+  "maximo": 480,
+  "nota": "comprobación independiente; las marcas por palabra de Whisper tienen un margen propio de unos 200 ms"
+ },
+ "texto_reconocido_es": "Hola bienvenido de nuevo a Spreadsheet Shortcuts, hoy cambiamos buscar v por buscar x en menos de un minuto, imagina una lista de códigos de producto en la columna y precios en la C, haz clic en la celda del precio, escribe igual buscar x y abre el paréntesis, primero elige el código que buscas, segundo selecciona la columna de códigos, tercero selecciona la columna de precios, si hará el paréntesis y pulsa enter, eso es todo sin contar columnas, si el código no existe agrega un cuarto argumento como comillas no encontrado comillas y nunca más verás ese feo error numeral en el vada de consejo buscar x busca en amas direcciones así que tus columnas pueden ir en cualquier orden, si te abro el tiempo suscríbete y nos vemos en el próximo libro.",
+ "revision": {
+  "items": 15,
+  "editados_por_revisor": 0,
+  "ids_editados": [],
+  "ediciones_por_minuto": 0.0,
+  "correcciones_transcripcion": 0
+ },
+ "terminologia": {
+  "apariciones": 2,
+  "cruda_correcta": 2,
+  "final_correcta": 2
+ },
+ "comparacion_cruda": {
+  "lufs": -14.0,
+  "aceleradas": 6,
+  "no_caben": [
+   2,
+   10
+  ]
+ },
+ "encaje": {
+  "frases": 12,
+  "aceleradas": 2,
+  "no_caben": []
+ }
+}

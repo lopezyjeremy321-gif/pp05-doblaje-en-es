@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.828
+Hi, welcome back to Spreadsheet Shortcuts. Today we're replacing VLOOKUP with XLOOKUP in under a minute.
+
+00:00:08.278 --> 00:00:13.207
+Say you have a list of product codes in column A and prices in column C.
+
+00:00:13.657 --> 00:00:19.840
+Click the cell where you want the price, type equals XLOOKUP, and open the parenthesis.
+
+00:00:20.290 --> 00:00:30.329
+First, pick the code you're looking for. Second, select the column of codes. Third, select the column of prices.
+
+00:00:30.779 --> 00:00:36.987
+Close the parenthesis and press Enter. That's it: no column numbers to count.
+
+00:00:37.437 --> 00:00:47.735
+If the code doesn't exist, add a fourth argument like, quote, not found, quote, and you'll never see that ugly N/A error again.
+
+00:00:48.185 --> 00:00:54.964
+Pro tip: XLOOKUP works left to right and right to left, so your columns can be in any order.
+
+00:00:55.414 --> 00:01:00.383
+If this saved you time, subscribe, and I'll see you in the next workbook.
+

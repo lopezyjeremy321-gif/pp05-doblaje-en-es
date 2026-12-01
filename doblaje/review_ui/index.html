@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión de doblaje</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#lista">Saltar a las frases</a>
+<header class="top">
+  <div>
+    <p class="kicker">Revisión humana · nada se graba sin tu aprobación</p>
+    <h1 id="titulo">Revisión de doblaje</h1>
+  </div>
+  <p id="estado" class="estado" role="status" aria-live="polite"></p>
+</header>
+<main>
+  <p class="ayuda">Escucha el tramo original, corrige el inglés si el reconocimiento se equivocó, ajusta el español y aprueba frase por frase. Si cambias una frase aprobada, vuelve a quedar pendiente.</p>
+  <audio id="audio" src="audio.wav" preload="auto"></audio>
+  <ol id="lista" class="lista"></ol>
+</main>
+<template id="tpl">
+  <li class="item">
+    <div class="cab">
+      <span class="num"></span>
+      <button type="button" class="play">▶ Escuchar original</button>
+      <span class="sello"></span>
+    </div>
+    <label class="lbl lbl-en">Inglés (transcrito)<textarea class="en" rows="2"></textarea></label>
+    <dl class="comp">
+      <div><dt>Traducción cruda (sin glosario)</dt><dd class="raw"></dd></div>
+      <div><dt>Propuesta (glosario + tiempo)</dt><dd class="prop"></dd></div>
+    </dl>
+    <label class="lbl">Español final<textarea class="es" rows="2"></textarea></label>
+    <p class="cuenta"></p>
+    <label class="lbl">Comentario<input class="com" type="text" maxlength="500"></label>
+    <div class="acc">
+      <button type="button" class="guardar">Guardar cambios</button>
+      <button type="button" class="aprobar">Aprobar</button>
+    </div>
+    <p class="err" role="alert"></p>
+    <details class="bit"><summary>Bitácora</summary><ul></ul></details>
+  </li>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

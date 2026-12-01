@@ -1,0 +1,46 @@
+{
+ "axe": {
+  "/ light": [],
+  "/en/ light": [],
+  "/ dark": [],
+  "/en/ dark": []
+ },
+ "videos": {
+  "/": [
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "original-en.mp4"
+   },
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "ia-sin-revisar-es.mp4"
+   },
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "revisado-es.mp4"
+   }
+  ],
+  "/en/": [
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "original-en.mp4"
+   },
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "ia-sin-revisar-es.mp4"
+   },
+   {
+    "tracks": 1,
+    "poster": true,
+    "src": "revisado-es.mp4"
+   }
+  ]
+ },
+ "movil_sin_scroll_horizontal": true,
+ "axe_total": 0
+}

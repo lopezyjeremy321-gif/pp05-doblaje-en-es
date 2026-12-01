@@ -1,0 +1,1092 @@
+{
+ "project": "excel-xlookup",
+ "audio": "fuente/voice_en.wav",
+ "created": "2026-12-01T18:26:25",
+ "asr_seconds": 30.3,
+ "asr_segments": [
+  {
+   "start": 0.0,
+   "end": 2.74,
+   "text": "Hi, welcome back to Spreadsheet Shortcuts.",
+   "words": [
+    {
+     "w": "Hi,",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "w": "welcome",
+     "start": 0.74,
+     "end": 1.08
+    },
+    {
+     "w": "back",
+     "start": 1.08,
+     "end": 1.4
+    },
+    {
+     "w": "to",
+     "start": 1.4,
+     "end": 1.6
+    },
+    {
+     "w": "Spreadsheet",
+     "start": 1.6,
+     "end": 2.24
+    },
+    {
+     "w": "Shortcuts.",
+     "start": 2.24,
+     "end": 2.74
+    }
+   ],
+   "i": 0
+  },
+  {
+   "start": 3.56,
+   "end": 6.94,
+   "text": "Today we're replacing VLOOKUP with SLOOKUP in under a minute.",
+   "words": [
+    {
+     "w": "Today",
+     "start": 3.56,
+     "end": 4.08
+    },
+    {
+     "w": "we're",
+     "start": 4.08,
+     "end": 4.36
+    },
+    {
+     "w": "replacing",
+     "start": 4.36,
+     "end": 4.78
+    },
+    {
+     "w": "VLOOKUP",
+     "start": 4.78,
+     "end": 5.48
+    },
+    {
+     "w": "with",
+     "start": 5.48,
+     "end": 5.68
+    },
+    {
+     "w": "SLOOKUP",
+     "start": 5.68,
+     "end": 6.14
+    },
+    {
+     "w": "in",
+     "start": 6.14,
+     "end": 6.34
+    },
+    {
+     "w": "under",
+     "start": 6.34,
+     "end": 6.6
+    },
+    {
+     "w": "a",
+     "start": 6.6,
+     "end": 6.74
+    },
+    {
+     "w": "minute.",
+     "start": 6.74,
+     "end": 6.94
+    }
+   ],
+   "i": 1
+  },
+  {
+   "start": 8.08,
+   "end": 12.4,
+   "text": "Say you have a list of product codes in column A and prices in column C.",
+   "words": [
+    {
+     "w": "Say",
+     "start": 8.08,
+     "end": 8.62
+    },
+    {
+     "w": "you",
+     "start": 8.62,
+     "end": 8.82
+    },
+    {
+     "w": "have",
+     "start": 8.82,
+     "end": 9.02
+    },
+    {
+     "w": "a",
+     "start": 9.02,
+     "end": 9.14
+    },
+    {
+     "w": "list",
+     "start": 9.14,
+     "end": 9.3
+    },
+    {
+     "w": "of",
+     "start": 9.3,
+     "end": 9.46
+    },
+    {
+     "w": "product",
+     "start": 9.46,
+     "end": 9.76
+    },
+    {
+     "w": "codes",
+     "start": 9.76,
+     "end": 10.14
+    },
+    {
+     "w": "in",
+     "start": 10.14,
+     "end": 10.36
+    },
+    {
+     "w": "column",
+     "start": 10.36,
+     "end": 10.66
+    },
+    {
+     "w": "A",
+     "start": 10.66,
+     "end": 10.88
+    },
+    {
+     "w": "and",
+     "start": 10.88,
+     "end": 11.06
+    },
+    {
+     "w": "prices",
+     "start": 11.06,
+     "end": 11.42
+    },
+    {
+     "w": "in",
+     "start": 11.42,
+     "end": 11.74
+    },
+    {
+     "w": "column",
+     "start": 11.74,
+     "end": 12.04
+    },
+    {
+     "w": "C.",
+     "start": 12.04,
+     "end": 12.4
+    }
+   ],
+   "i": 2
+  },
+  {
+   "start": 13.34,
+   "end": 18.94,
+   "text": "Click the cell where you want the price, type equals SLOOKUP, and open the parenthesis.",
+   "words": [
+    {
+     "w": "Click",
+     "start": 13.34,
+     "end": 13.94
+    },
+    {
+     "w": "the",
+     "start": 13.94,
+     "end": 14.14
+    },
+    {
+     "w": "cell",
+     "start": 14.14,
+     "end": 14.36
+    },
+    {
+     "w": "where",
+     "start": 14.36,
+     "end": 14.56
+    },
+    {
+     "w": "you",
+     "start": 14.56,
+     "end": 14.76
+    },
+    {
+     "w": "want",
+     "start": 14.76,
+     "end": 15.0
+    },
+    {
+     "w": "the",
+     "start": 15.0,
+     "end": 15.16
+    },
+    {
+     "w": "price,",
+     "start": 15.16,
+     "end": 15.48
+    },
+    {
+     "w": "type",
+     "start": 15.96,
+     "end": 16.26
+    },
+    {
+     "w": "equals",
+     "start": 16.26,
+     "end": 16.56
+    },
+    {
+     "w": "SLOOKUP,",
+     "start": 16.56,
+     "end": 17.18
+    },
+    {
+     "w": "and",
+     "start": 17.6,
+     "end": 17.84
+    },
+    {
+     "w": "open",
+     "start": 17.84,
+     "end": 18.1
+    },
+    {
+     "w": "the",
+     "start": 18.1,
+     "end": 18.26
+    },
+    {
+     "w": "parenthesis.",
+     "start": 18.26,
+     "end": 18.94
+    }
+   ],
+   "i": 3
+  },
+  {
+   "start": 20.14,
+   "end": 22.8,
+   "text": "First, pick the code you're looking for.",
+   "words": [
+    {
+     "w": "First,",
+     "start": 20.14,
+     "end": 20.74
+    },
+    {
+     "w": "pick",
+     "start": 21.32,
+     "end": 21.54
+    },
+    {
+     "w": "the",
+     "start": 21.54,
+     "end": 21.72
+    },
+    {
+     "w": "code",
+     "start": 21.72,
+     "end": 21.92
+    },
+    {
+     "w": "you're",
+     "start": 21.92,
+     "end": 22.2
+    },
+    {
+     "w": "looking",
+     "start": 22.2,
+     "end": 22.44
+    },
+    {
+     "w": "for.",
+     "start": 22.44,
+     "end": 22.8
+    }
+   ],
+   "i": 4
+  },
+  {
+   "start": 23.54,
+   "end": 26.02,
+   "text": "Second, select the column of codes.",
+   "words": [
+    {
+     "w": "Second,",
+     "start": 23.54,
+     "end": 24.14
+    },
+    {
+     "w": "select",
+     "start": 24.68,
+     "end": 25.02
+    },
+    {
+     "w": "the",
+     "start": 25.02,
+     "end": 25.24
+    },
+    {
+     "w": "column",
+     "start": 25.24,
+     "end": 25.52
+    },
+    {
+     "w": "of",
+     "start": 25.52,
+     "end": 25.74
+    },
+    {
+     "w": "codes.",
+     "start": 25.74,
+     "end": 26.02
+    }
+   ],
+   "i": 5
+  },
+  {
+   "start": 26.78,
+   "end": 29.34,
+   "text": "Third, select the column of prices.",
+   "words": [
+    {
+     "w": "Third,",
+     "start": 26.78,
+     "end": 27.38
+    },
+    {
+     "w": "select",
+     "start": 27.88,
+     "end": 28.28
+    },
+    {
+     "w": "the",
+     "start": 28.28,
+     "end": 28.44
+    },
+    {
+     "w": "column",
+     "start": 28.44,
+     "end": 28.76
+    },
+    {
+     "w": "of",
+     "start": 28.76,
+     "end": 28.94
+    },
+    {
+     "w": "prices.",
+     "start": 28.94,
+     "end": 29.34
+    }
+   ],
+   "i": 6
+  },
+  {
+   "start": 30.52,
+   "end": 32.78,
+   "text": "Close the parenthesis and press Enter.",
+   "words": [
+    {
+     "w": "Close",
+     "start": 30.52,
+     "end": 31.12
+    },
+    {
+     "w": "the",
+     "start": 31.12,
+     "end": 31.34
+    },
+    {
+     "w": "parenthesis",
+     "start": 31.34,
+     "end": 31.94
+    },
+    {
+     "w": "and",
+     "start": 31.94,
+     "end": 32.18
+    },
+    {
+     "w": "press",
+     "start": 32.18,
+     "end": 32.44
+    },
+    {
+     "w": "Enter.",
+     "start": 32.44,
+     "end": 32.78
+    }
+   ],
+   "i": 7
+  },
+  {
+   "start": 33.7,
+   "end": 36.08,
+   "text": "That's it, no column numbers to count.",
+   "words": [
+    {
+     "w": "That's",
+     "start": 33.7,
+     "end": 34.06
+    },
+    {
+     "w": "it,",
+     "start": 34.06,
+     "end": 34.16
+    },
+    {
+     "w": "no",
+     "start": 34.64,
+     "end": 34.8
+    },
+    {
+     "w": "column",
+     "start": 34.8,
+     "end": 35.12
+    },
+    {
+     "w": "numbers",
+     "start": 35.12,
+     "end": 35.58
+    },
+    {
+     "w": "to",
+     "start": 35.58,
+     "end": 35.76
+    },
+    {
+     "w": "count.",
+     "start": 35.76,
+     "end": 36.08
+    }
+   ],
+   "i": 8
+  },
+  {
+   "start": 37.16,
+   "end": 46.86,
+   "text": "If the code doesn't exist, add a fourth argument like, quote, not found, quote, and you'll never see that ugly N-slash-A error again.",
+   "words": [
+    {
+     "w": "If",
+     "start": 37.16,
+     "end": 37.66
+    },
+    {
+     "w": "the",
+     "start": 37.66,
+     "end": 37.8
+    },
+    {
+     "w": "code",
+     "start": 37.8,
+     "end": 38.04
+    },
+    {
+     "w": "doesn't",
+     "start": 38.04,
+     "end": 38.42
+    },
+    {
+     "w": "exist,",
+     "start": 38.42,
+     "end": 38.86
+    },
+    {
+     "w": "add",
+     "start": 39.34,
+     "end": 39.58
+    },
+    {
+     "w": "a",
+     "start": 39.58,
+     "end": 39.7
+    },
+    {
+     "w": "fourth",
+     "start": 39.7,
+     "end": 39.92
+    },
+    {
+     "w": "argument",
+     "start": 39.92,
+     "end": 40.36
+    },
+    {
+     "w": "like,",
+     "start": 40.36,
+     "end": 40.74
+    },
+    {
+     "w": "quote,",
+     "start": 41.26,
+     "end": 41.5
+    },
+    {
+     "w": "not",
+     "start": 42.06,
+     "end": 42.24
+    },
+    {
+     "w": "found,",
+     "start": 42.24,
+     "end": 42.62
+    },
+    {
+     "w": "quote,",
+     "start": 43.14,
+     "end": 43.4
+    },
+    {
+     "w": "and",
+     "start": 43.92,
+     "end": 44.1
+    },
+    {
+     "w": "you'll",
+     "start": 44.1,
+     "end": 44.34
+    },
+    {
+     "w": "never",
+     "start": 44.34,
+     "end": 44.54
+    },
+    {
+     "w": "see",
+     "start": 44.54,
+     "end": 44.86
+    },
+    {
+     "w": "that",
+     "start": 44.86,
+     "end": 45.04
+    },
+    {
+     "w": "ugly",
+     "start": 45.04,
+     "end": 45.34
+    },
+    {
+     "w": "N",
+     "start": 45.34,
+     "end": 45.58
+    },
+    {
+     "w": "-slash",
+     "start": 45.58,
+     "end": 46.0
+    },
+    {
+     "w": "-A",
+     "start": 46.0,
+     "end": 46.16
+    },
+    {
+     "w": "error",
+     "start": 46.16,
+     "end": 46.44
+    },
+    {
+     "w": "again.",
+     "start": 46.44,
+     "end": 46.86
+    }
+   ],
+   "i": 9
+  },
+  {
+   "start": 47.96,
+   "end": 54.08,
+   "text": "Pro tip, SLOOKUP works left to right and right to left, so your columns can be in any order.",
+   "words": [
+    {
+     "w": "Pro",
+     "start": 47.96,
+     "end": 48.56
+    },
+    {
+     "w": "tip,",
+     "start": 48.56,
+     "end": 48.82
+    },
+    {
+     "w": "SLOOKUP",
+     "start": 49.3,
+     "end": 49.84
+    },
+    {
+     "w": "works",
+     "start": 49.84,
+     "end": 50.14
+    },
+    {
+     "w": "left",
+     "start": 50.14,
+     "end": 50.38
+    },
+    {
+     "w": "to",
+     "start": 50.38,
+     "end": 50.58
+    },
+    {
+     "w": "right",
+     "start": 50.58,
+     "end": 50.76
+    },
+    {
+     "w": "and",
+     "start": 50.76,
+     "end": 50.96
+    },
+    {
+     "w": "right",
+     "start": 50.96,
+     "end": 51.18
+    },
+    {
+     "w": "to",
+     "start": 51.18,
+     "end": 51.36
+    },
+    {
+     "w": "left,",
+     "start": 51.36,
+     "end": 51.66
+    },
+    {
+     "w": "so",
+     "start": 52.12,
+     "end": 52.38
+    },
+    {
+     "w": "your",
+     "start": 52.38,
+     "end": 52.58
+    },
+    {
+     "w": "columns",
+     "start": 52.58,
+     "end": 52.96
+    },
+    {
+     "w": "can",
+     "start": 52.96,
+     "end": 53.24
+    },
+    {
+     "w": "be",
+     "start": 53.24,
+     "end": 53.4
+    },
+    {
+     "w": "in",
+     "start": 53.4,
+     "end": 53.58
+    },
+    {
+     "w": "any",
+     "start": 53.58,
+     "end": 53.82
+    },
+    {
+     "w": "order.",
+     "start": 53.82,
+     "end": 54.08
+    }
+   ],
+   "i": 10
+  },
+  {
+   "start": 55.14,
+   "end": 59.46,
+   "text": "If this saved you time, subscribe, and I'll see you in the next workbook.",
+   "words": [
+    {
+     "w": "If",
+     "start": 55.14,
+     "end": 55.62
+    },
+    {
+     "w": "this",
+     "start": 55.62,
+     "end": 55.84
+    },
+    {
+     "w": "saved",
+     "start": 55.84,
+     "end": 56.12
+    },
+    {
+     "w": "you",
+     "start": 56.12,
+     "end": 56.3
+    },
+    {
+     "w": "time,",
+     "start": 56.3,
+     "end": 56.6
+    },
+    {
+     "w": "subscribe,",
+     "start": 56.9,
+     "end": 57.2
+    },
+    {
+     "w": "and",
+     "start": 57.74,
+     "end": 57.9
+    },
+    {
+     "w": "I'll",
+     "start": 57.9,
+     "end": 58.12
+    },
+    {
+     "w": "see",
+     "start": 58.12,
+     "end": 58.3
+    },
+    {
+     "w": "you",
+     "start": 58.3,
+     "end": 58.44
+    },
+    {
+     "w": "in",
+     "start": 58.44,
+     "end": 58.58
+    },
+    {
+     "w": "the",
+     "start": 58.58,
+     "end": 58.68
+    },
+    {
+     "w": "next",
+     "start": 58.68,
+     "end": 58.92
+    },
+    {
+     "w": "workbook.",
+     "start": 58.92,
+     "end": 59.46
+    }
+   ],
+   "i": 11
+  }
+ ],
+ "items": [
+  {
+   "i": 0,
+   "kind": "segment",
+   "start": 0.0,
+   "end": 2.74,
+   "en": "Hi, welcome back to Spreadsheet Shortcuts.",
+   "max_chars": 51,
+   "raw": "Hola, bienvenido de nuevo a Atajos de Hojas de Cálculo.",
+   "proposed": "Hola, bienvenido de nuevo a Spreadsheet Shortcuts.",
+   "es": "Hola, bienvenido de nuevo a Spreadsheet Shortcuts.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:50",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "kind": "segment",
+   "start": 3.56,
+   "end": 6.94,
+   "en": "Today we're replacing VLOOKUP with SLOOKUP in under a minute.",
+   "max_chars": 66,
+   "raw": "Hoy vamos a reemplazar BUSCARV por SLOOKUP en menos de un minuto.",
+   "proposed": "Hoy cambiamos BUSCARV por BUSCARX en menos de un minuto.",
+   "es": "Hoy cambiamos BUSCARV por BUSCARX en menos de un minuto.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:47",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "kind": "segment",
+   "start": 8.08,
+   "end": 12.4,
+   "en": "Say you have a list of product codes in column A and prices in column C.",
+   "max_chars": 77,
+   "raw": "Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.",
+   "proposed": "Imagina una lista de códigos de producto en la columna A y precios en la C.",
+   "es": "Imagina una lista de códigos de producto en la columna A y precios en la C.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:46",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "kind": "segment",
+   "start": 13.34,
+   "end": 18.94,
+   "en": "Click the cell where you want the price, type equals SLOOKUP, and open the parenthesis.",
+   "max_chars": 100,
+   "raw": "Haz clic en la celda donde quieres el precio, escribe igual SLOOKUP y abre el paréntesis.",
+   "proposed": "Haz clic en la celda del precio, escribe igual BUSCARX y abre el paréntesis.",
+   "es": "Haz clic en la celda del precio, escribe igual BUSCARX y abre el paréntesis.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:46:55",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "kind": "segment",
+   "start": 20.14,
+   "end": 22.8,
+   "en": "First, pick the code you're looking for.",
+   "max_chars": 49,
+   "raw": "Primero, elige el código que estás buscando.",
+   "proposed": "Primero, elige el código que buscas.",
+   "es": "Primero, elige el código que buscas.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:44",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "kind": "segment",
+   "start": 23.54,
+   "end": 26.02,
+   "en": "Second, select the column of codes.",
+   "max_chars": 47,
+   "raw": "Segundo, selecciona la columna de códigos.",
+   "proposed": "Segundo, selecciona la columna de códigos.",
+   "es": "Segundo, selecciona la columna de códigos.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:48:05",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "kind": "segment",
+   "start": 26.78,
+   "end": 29.34,
+   "en": "Third, select the column of prices.",
+   "max_chars": 54,
+   "raw": "Tercero, selecciona la columna de precios.",
+   "proposed": "Tercero, selecciona la columna de precios.",
+   "es": "Tercero, selecciona la columna de precios.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:48:06",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "kind": "segment",
+   "start": 30.52,
+   "end": 32.78,
+   "en": "Close the parenthesis and press Enter.",
+   "max_chars": 46,
+   "raw": "Cierra el paréntesis y presiona Enter.",
+   "proposed": "Cierra el paréntesis y pulsa Enter.",
+   "es": "Cierra el paréntesis y pulsa Enter.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:00",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "kind": "segment",
+   "start": 33.7,
+   "end": 36.08,
+   "en": "That's it, no column numbers to count.",
+   "max_chars": 50,
+   "raw": "Eso es todo, sin números de columna que contar.",
+   "proposed": "Eso es todo, sin contar columnas.",
+   "es": "Eso es todo, sin contar columnas.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:09",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "kind": "segment",
+   "start": 37.16,
+   "end": 46.86,
+   "en": "If the code doesn't exist, add a fourth argument like, quote, not found, quote, and you'll never see that ugly N-slash-A error again.",
+   "max_chars": 160,
+   "raw": "Si el código no existe, agrega un cuarto argumento como, comillas, no encontrado, comillas, y nunca más verás ese feo error N barra A.",
+   "proposed": "Si el código no existe, agrega un cuarto argumento, como comillas, no encontrado, comillas, y nunca más verás ese feo error #N/D.",
+   "es": "Si el código no existe, agrega un cuarto argumento, como comillas, no encontrado, comillas, y nunca más verás ese feo error #N/D.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:29",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "kind": "segment",
+   "start": 47.96,
+   "end": 54.08,
+   "en": "Pro tip, SLOOKUP works left to right and right to left, so your columns can be in any order.",
+   "max_chars": 106,
+   "raw": "Consejo profesional: SLOOKUP funciona de izquierda a derecha y de derecha a izquierda, así que tus columnas pueden estar en cualquier orden.",
+   "proposed": "Consejo: BUSCARX busca en ambas direcciones, así que tus columnas pueden ir en cualquier orden.",
+   "es": "Consejo: BUSCARX busca en ambas direcciones, así que tus columnas pueden ir en cualquier orden.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:34",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "kind": "segment",
+   "start": 55.14,
+   "end": 59.46,
+   "en": "If this saved you time, subscribe, and I'll see you in the next workbook.",
+   "max_chars": 73,
+   "raw": "Si esto te ahorró tiempo, suscríbete, y nos vemos en el próximo libro de trabajo.",
+   "proposed": "Si te ahorré tiempo, suscríbete y nos vemos en el próximo libro.",
+   "es": "Si te ahorré tiempo, suscríbete y nos vemos en el próximo libro.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:35",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 100,
+   "kind": "title",
+   "en": "",
+   "raw": "",
+   "proposed": "Reemplaza BUSCARV con BUSCARX en menos de un minuto",
+   "es": "Reemplaza BUSCARV con BUSCARX en menos de un minuto",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:36",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 101,
+   "kind": "description",
+   "en": "",
+   "raw": "",
+   "proposed": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/A. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
+   "es": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/A. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:37",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  },
+  {
+   "i": 102,
+   "kind": "thumbnail",
+   "en": "",
+   "raw": "",
+   "proposed": "¡Adiós BUSCARV!",
+   "es": "¡Adiós BUSCARV!",
+   "approved": true,
+   "comment": "",
+   "log": [
+    {
+     "at": "2026-12-01T18:47:38",
+     "by": "Jeremy",
+     "approved": true
+    },
+    {
+     "at": "2026-12-01T18:47:39",
+     "by": "Jeremy",
+     "approved": false
+    },
+    {
+     "at": "2026-12-01T18:48:12",
+     "by": "Jeremy",
+     "approved": true
+    }
+   ]
+  }
+ ]
+}

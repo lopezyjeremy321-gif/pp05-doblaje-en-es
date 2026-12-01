@@ -1,0 +1,21 @@
+# Glosario del cliente (demo): canal "Spreadsheet Shortcuts", cursos de Excel.
+variant: "Español latino neutro (audiencia de EE. UU. y Latinoamérica)"
+tone: "Cercano, tuteo, frases cortas"
+terms:
+  Spreadsheet Shortcuts: keep            # nombre del canal
+  XLOOKUP: BUSCARX                       # nombre real de la función en Excel en español
+  VLOOKUP: BUSCARV
+  "N/A error": "error #N/D"              # en Excel en español el error se llama #N/D
+  "equals": "igual (signo =)"
+  workbook: libro
+  column: columna
+  cell: celda
+  Enter: Enter
+  subscribe: suscríbete
+
+# Cómo debe DECIRLO la voz (no cambia el texto aprobado ni los subtítulos).
+pronounce:
+  BUSCARX: "buscar equis"
+  BUSCARV: "buscar uve"
+  "#N/D": "numeral, ene, barra, de"
+  Spreadsheet Shortcuts: "Sprédshit Shórtcats"

@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.489
+Hola, bienvenido de nuevo a Atajos de Hojas de Cálculo.
+
+00:00:03.560 --> 00:00:07.877
+Hoy vamos a reemplazar BUSCARV por SLOOKUP en menos de un minuto.
+
+00:00:08.080 --> 00:00:13.832
+Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.
+
+00:00:13.340 --> 00:00:19.083
+Haz clic en la celda donde quieres el precio, escribe igual SLOOKUP y abre el paréntesis.
+
+00:00:20.140 --> 00:00:23.460
+Primero, elige el código que estás buscando.
+
+00:00:23.540 --> 00:00:26.718
+Segundo, selecciona la columna de códigos.
+
+00:00:26.780 --> 00:00:29.790
+Tercero, selecciona la columna de precios.
+
+00:00:30.520 --> 00:00:32.916
+Cierra el paréntesis y presiona Enter.
+
+00:00:33.700 --> 00:00:37.093
+Eso es todo, sin números de columna que contar.
+
+00:00:37.160 --> 00:00:46.294
+Si el código no existe, agrega un cuarto argumento como, comillas, no encontrado, comillas, y nunca más verás ese feo error N barra A.
+
+00:00:47.960 --> 00:00:55.265
+Consejo profesional: SLOOKUP funciona de izquierda a derecha y de derecha a izquierda, así que tus columnas pueden estar en cualquier orden.
+
+00:00:55.140 --> 00:01:00.741
+Si esto te ahorró tiempo, suscríbete, y nos vemos en el próximo libro de trabajo.
+

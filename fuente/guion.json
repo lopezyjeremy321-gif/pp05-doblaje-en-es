@@ -1,0 +1,61 @@
+{
+ "duration": 60.833,
+ "segments": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 7.828,
+   "text": "Hi, welcome back to Spreadsheet Shortcuts. Today we're replacing VLOOKUP with XLOOKUP in under a minute.",
+   "title": "XLOOKUP in 60 seconds"
+  },
+  {
+   "i": 1,
+   "start": 8.278,
+   "end": 13.207,
+   "text": "Say you have a list of product codes in column A and prices in column C.",
+   "title": "Codes in A, prices in C"
+  },
+  {
+   "i": 2,
+   "start": 13.657,
+   "end": 19.84,
+   "text": "Click the cell where you want the price, type equals XLOOKUP, and open the parenthesis.",
+   "title": "=XLOOKUP("
+  },
+  {
+   "i": 3,
+   "start": 20.29,
+   "end": 30.329,
+   "text": "First, pick the code you're looking for. Second, select the column of codes. Third, select the column of prices.",
+   "title": "=XLOOKUP(E2, A2:A9, C2:C9"
+  },
+  {
+   "i": 4,
+   "start": 30.779,
+   "end": 36.987,
+   "text": "Close the parenthesis and press Enter. That's it: no column numbers to count.",
+   "title": "=XLOOKUP(E2, A2:A9, C2:C9)"
+  },
+  {
+   "i": 5,
+   "start": 37.437,
+   "end": 47.735,
+   "text": "If the code doesn't exist, add a fourth argument like, quote, not found, quote, and you'll never see that ugly N/A error again.",
+   "title": "=XLOOKUP(E2, A2:A9, C2:C9, \"Not found\")"
+  },
+  {
+   "i": 6,
+   "start": 48.185,
+   "end": 54.964,
+   "text": "Pro tip: XLOOKUP works left to right and right to left, so your columns can be in any order.",
+   "title": "Works in both directions"
+  },
+  {
+   "i": 7,
+   "start": 55.414,
+   "end": 60.383,
+   "text": "If this saved you time, subscribe, and I'll see you in the next workbook.",
+   "title": "Subscribe \u00b7 Spreadsheet Shortcuts"
+  }
+ ]
+}

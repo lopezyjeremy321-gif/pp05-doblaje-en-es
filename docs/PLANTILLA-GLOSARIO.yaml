@@ -1,0 +1,25 @@
+# Plantilla de glosario por cliente · Client glossary template
+# Cópiala a proyectos/<cliente>/glosario.yaml y llénala con el cliente en la primera llamada.
+
+variant: "Español latino neutro (audiencia de EE. UU. y Latinoamérica)"   # u "Español de España"
+tone: "Cercano, tuteo, frases cortas"                                    # o "usted, formal"
+speaker: "Hombre, 30–40 años, enérgico"                                  # para elegir una voz del mismo género y tono
+
+terms:
+  # término en inglés: cómo va en español
+  # "keep" = no se traduce (marcas, nombre del canal, nombres de productos)
+  Your Channel Name: keep
+  YourProduct: keep
+  # nombres de funciones o menús tal como aparecen en el programa en español
+  XLOOKUP: BUSCARX
+  Settings: Configuración
+  # palabras que el cliente NO quiere (se revisan a mano)
+  # "hack": evitar, usar "truco"
+
+# Las palabras con mayúsculas también se le dan al reconocimiento de voz,
+# para que no confunda nombres propios (por ejemplo XLOOKUP con "SLOOKUP").
+
+# Pronunciación SOLO para la voz (los subtítulos conservan la forma escrita).
+pronounce:
+  XLOOKUP: "buscar equis"
+  "#N/D": "numeral, ene, barra, de"
