@@ -14,20 +14,20 @@ Persona de ejemplo: un creador de cursos de Excel en inglés con 200 mil suscrip
 | Medición | Resultado | Meta |
 |---|---|---|
 | Volumen integrado de la pista española | -14,0 LUFS | -14 ±1 |
-| Desfase subtítulo ↔ voz (12 frases, inicio de voz por energía) | mediana 15 ms · máximo 50 ms | ≤ 150 ms |
-| Desfase medido además con Whisper (comprobación independiente) | mediana 140 ms · máximo 480 ms | margen propio de Whisper ≈ 200 ms |
+| Desfase subtítulo ↔ voz (12 frases, inicio de voz por energía) | mediana 15 ms · máximo 38 ms | ≤ 150 ms |
+| Desfase medido además con Whisper (comprobación independiente) | mediana 220 ms · máximo 520 ms | margen propio de Whisper ≈ 200 ms |
 | Piezas aprobadas por Jeremy antes de grabar (12 frases + título, descripción, miniatura) | 15 / 15, con registro de quién y cuándo | 100 % |
 | Frases que hubo que acelerar para caber: revisada vs. IA sin revisar | 2 de 12 (ninguna se pasa) vs. 6 de 12 (2 se pasan) | ≤ 1,15× |
 | Errores de la IA sin revisar que corrigió la versión propuesta | 3 nombres de función que no existen en Excel en español ("SLOOKUP"), 1 nombre de error equivocado ("N barra A" en vez de #N/D), 1 nombre de canal traducido, 4 frases demasiado largas | — |
-| Ediciones del revisor sobre la propuesta | 0 (aprobó las propuestas tal cual) | — |
+| Ediciones del revisor sobre la propuesta | 1: la descripción decía "#N/A" y pasó a "#N/D" (se volvió a aprobar) | — |
+| Términos del glosario bien dichos (BUSCARX, BUSCARV, #N/D): revisada vs. IA sin revisar | 5 / 5 vs. 2 / 5 | 100 % |
 | Accesibilidad de la página (axe, ES y EN, claro y oscuro) | 0 violaciones · videos con subtítulos | 0 |
 | Lighthouse móvil en producción (ES y EN) | accesibilidad, buenas prácticas y SEO 100; rendimiento entre 67 y 98 según la carga de la máquina que mide (sin JavaScript en la página) | — |
 | Pruebas | 14 (candado de aprobación, bitácora, pronunciación, contraste, SRT/VTT) | — |
 
 ### Lo que todavía no está perfecto (dicho tal cual)
-- **Reconocimiento en inglés:** oyó "SLOOKUP" en vez de XLOOKUP aun con el glosario como vocabulario. La traducción propuesta salió bien (BUSCARX), pero la transcripción en inglés quedó sin corregir en la revisión ([primera pasada sin vocabulario](verificacion/review-sin-vocabulario.json)).
-- **Pronunciación:** Piper leía "BUSCARX" como "buscac". Se agregó una tabla `pronounce` en el glosario que cambia solo lo que dice la voz ("buscar equis"); los subtítulos conservan lo aprobado. "#N/D" sigue sonando poco claro dentro de la frase.
-- **La descripción aprobada dice "#N/A"**; en Excel en español es "#N/D".
+- **Reconocimiento en inglés:** oyó "SLOOKUP" en vez de XLOOKUP aun con el glosario como vocabulario. La traducción propuesta salió bien (BUSCARX), y la transcripción en inglés se corrigió a mano el 2026-12-02; el texto original del reconocimiento queda en `en_asr` ([primera pasada sin vocabulario](verificacion/review-sin-vocabulario.json)).
+- **Pronunciación:** Piper leía "BUSCARX" como "buscac". Se agregó una tabla `pronounce` en el glosario que cambia solo lo que dice la voz ("buscar equis"); los subtítulos conservan lo aprobado. Para "#N/D" probé 14 variantes con Whisper como oyente: solo "numeral, letra ene, barra, letra de" se entiende, y obliga a acelerar esa frase 1,10×.
 - El texto dibujado en el video queda en inglés, y la separación de voz y fondo (Demucs) para videos con audio mezclado está pendiente: este video ya trae voz y fondo por separado.
 
 ## Cómo funciona

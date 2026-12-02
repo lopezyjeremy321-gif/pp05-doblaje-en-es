@@ -1,17 +1,17 @@
 1
-00:00:00,000 --> 00:00:03,489
+00:00:00,000 --> 00:00:03,486
 Hola, bienvenido de nuevo a Atajos de Hojas de Cálculo.
 
 2
-00:00:03,560 --> 00:00:07,877
+00:00:03,560 --> 00:00:07,819
 Hoy vamos a reemplazar BUSCARV por SLOOKUP en menos de un minuto.
 
 3
-00:00:08,080 --> 00:00:13,832
+00:00:08,080 --> 00:00:13,798
 Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.
 
 4
-00:00:13,340 --> 00:00:19,083
+00:00:13,340 --> 00:00:19,095
 Haz clic en la celda donde quieres el precio, escribe igual SLOOKUP y abre el paréntesis.
 
 5
@@ -23,11 +23,11 @@ Primero, elige el código que estás buscando.
 Segundo, selecciona la columna de códigos.
 
 7
-00:00:26,780 --> 00:00:29,790
+00:00:26,780 --> 00:00:29,793
 Tercero, selecciona la columna de precios.
 
 8
-00:00:30,520 --> 00:00:32,916
+00:00:30,520 --> 00:00:32,965
 Cierra el paréntesis y presiona Enter.
 
 9
@@ -35,14 +35,14 @@ Cierra el paréntesis y presiona Enter.
 Eso es todo, sin números de columna que contar.
 
 10
-00:00:37,160 --> 00:00:46,294
+00:00:37,160 --> 00:00:46,316
 Si el código no existe, agrega un cuarto argumento como, comillas, no encontrado, comillas, y nunca más verás ese feo error N barra A.
 
 11
-00:00:47,960 --> 00:00:55,265
+00:00:47,960 --> 00:00:55,281
 Consejo profesional: SLOOKUP funciona de izquierda a derecha y de derecha a izquierda, así que tus columnas pueden estar en cualquier orden.
 
 12
-00:00:55,140 --> 00:01:00,741
+00:00:55,140 --> 00:01:00,722
 Si esto te ahorró tiempo, suscríbete, y nos vemos en el próximo libro de trabajo.
 

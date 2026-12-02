@@ -5,29 +5,31 @@
  "desfase_ms": {
   "frases_medidas": 12,
   "mediana": 15,
-  "maximo": 50,
+  "maximo": 38,
   "meta_ms": 150,
   "ok": true,
   "metodo": "inicio de voz detectado por energía en la pista de voz aislada vs. inicio del subtítulo"
  },
  "desfase_whisper_ms": {
   "frases_medidas": 12,
-  "mediana": 140,
-  "maximo": 480,
+  "mediana": 220,
+  "maximo": 520,
   "nota": "comprobación independiente; las marcas por palabra de Whisper tienen un margen propio de unos 200 ms"
  },
- "texto_reconocido_es": "Hola bienvenido de nuevo a Spreadsheet Shortcuts, hoy cambiamos buscar v por buscar x en menos de un minuto, imagina una lista de códigos de producto en la columna y precios en la C, haz clic en la celda del precio, escribe igual buscar x y abre el paréntesis, primero elige el código que buscas, segundo selecciona la columna de códigos, tercero selecciona la columna de precios, si hará el paréntesis y pulsa enter, eso es todo sin contar columnas, si el código no existe agrega un cuarto argumento como comillas no encontrado comillas y nunca más verás ese feo error numeral en el vada de consejo buscar x busca en amas direcciones así que tus columnas pueden ir en cualquier orden, si te abro el tiempo suscríbete y nos vemos en el próximo libro.",
+ "texto_reconocido_es": "Hola bienvenido de nuevo a Spreadseed Shortcuts. Hoy cambiamos buscar V por buscar X en menos de un minuto. Imagina una lista de códigos de producto en la columna y precios en la C. Ascric en la celda del precio. Escribe igual buscar X y abre el paréntesis. Primero elige el código que buscas. Segundo selecciona la columna de códigos. Tercero selecciona la columna de precios. Cierra el paréntesis y puse a enter. Eso es todo sin contar columnas. Si el código no existe agrega un cuarto argumento como comillas no encontrado comillas y nunca más verás ese feo error numeral letra n barra letra de consejo buscar X busca en ambas direcciones así que tus columnas pueden ir en cualquier orden. Si te ha dado tiempo suscríbete y nos vemos en el próximo libro.",
  "revision": {
   "items": 15,
-  "editados_por_revisor": 0,
-  "ids_editados": [],
-  "ediciones_por_minuto": 0.0,
-  "correcciones_transcripcion": 0
+  "editados_por_revisor": 1,
+  "ids_editados": [
+   101
+  ],
+  "ediciones_por_minuto": 0.99,
+  "correcciones_transcripcion": 3
  },
  "terminologia": {
-  "apariciones": 2,
+  "apariciones": 5,
   "cruda_correcta": 2,
-  "final_correcta": 2
+  "final_correcta": 5
  },
  "comparacion_cruda": {
   "lufs": -14.0,

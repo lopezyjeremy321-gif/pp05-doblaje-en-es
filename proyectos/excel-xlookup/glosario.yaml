@@ -17,5 +17,5 @@ terms:
 pronounce:
   BUSCARX: "buscar equis"
   BUSCARV: "buscar uve"
-  "#N/D": "numeral, ene, barra, de"
+  "#N/D": "numeral, letra ene, barra, letra de"   # probado con Whisper: la única variante que se entiende
   Spreadsheet Shortcuts: "Sprédshit Shórtcats"

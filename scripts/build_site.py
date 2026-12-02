@@ -70,9 +70,9 @@ T = {
         "docs": "Plantillas: <a href=\"{r}/blob/main/docs/PLANTILLA-CONSENTIMIENTO-VOZ.md\">consentimiento de voz y derechos</a> · <a href=\"{r}/blob/main/docs/PLANTILLA-GLOSARIO.yaml\">glosario por cliente</a> · <a href=\"{r}\">código en GitHub</a>",
         "foot": "Jeremy López · Jeiperd Solutions · República Dominicana (UTC-4)",
         "limits_h": "Lo que todavía no está perfecto",
-        "limits": ["La voz sintética aún pronuncia de forma poco clara “#N/D” dentro de la frase; en una entrega real lo grabaría con otra voz o lo reformularía.",
+        "limits": ["“#N/D” es difícil para la voz sintética: probé 14 formas de decirlo y solo “numeral, letra ene, barra, letra de” se entiende, a costa de acelerar esa frase 1,10×. En una entrega real lo grabaría con otra voz.",
                    "El texto dibujado en el video sigue en inglés; se puede rehacer como extra.",
-                   "Al reconocer el audio en inglés, el sistema oyó “SLOOKUP” en vez de XLOOKUP. La traducción propuesta salió bien gracias al glosario, pero la transcripción en inglés quedó sin corregir."],
+                   "Al reconocer el audio en inglés, el sistema oyó “SLOOKUP” en vez de XLOOKUP. La traducción propuesta salió bien gracias al glosario; la transcripción en inglés se corrigió después a mano (el original queda en el registro)."],
     },
     "en": {
         "lang": "en", "other": "/", "other_label": "Español", "title": "English-to-Spanish dubbing reviewed by a native speaker · PP05",
@@ -100,9 +100,9 @@ T = {
         "docs": "Templates: <a href=\"{r}/blob/main/docs/PLANTILLA-CONSENTIMIENTO-VOZ.md\">voice and rights consent</a> · <a href=\"{r}/blob/main/docs/PLANTILLA-GLOSARIO.yaml\">client glossary</a> · <a href=\"{r}\">code on GitHub</a>",
         "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)",
         "limits_h": "What isn't perfect yet",
-        "limits": ["The synthetic voice still says “#N/D” unclearly inside the sentence; in real delivery I'd re-voice or rephrase it.",
+        "limits": ["“#N/D” is hard for the synthetic voice: I tried 14 ways of saying it and only “numeral, letra ene, barra, letra de” is understood, at the cost of speeding that line up 1.10×. In real delivery I'd re-voice it.",
                    "Text drawn in the video stays in English; it can be redone as an extra.",
-                   "When recognizing the English audio, the system heard “SLOOKUP” instead of XLOOKUP. The proposed translation came out right thanks to the glossary, but the English transcript was left uncorrected."],
+                   "When recognizing the English audio, the system heard “SLOOKUP” instead of XLOOKUP. The proposed translation came out right thanks to the glossary; the English transcript was corrected by hand afterwards (the original stays in the log)."],
     },
 }
 

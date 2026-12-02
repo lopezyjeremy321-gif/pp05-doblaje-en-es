@@ -1,21 +1,21 @@
 1
-00:00:00,000 --> 00:00:03,016
+00:00:00,000 --> 00:00:02,991
 Hola, bienvenido de nuevo a Spreadsheet Shortcuts.
 
 2
-00:00:03,560 --> 00:00:08,001
+00:00:03,560 --> 00:00:07,901
 Hoy cambiamos BUSCARV por BUSCARX en menos de un minuto.
 
 3
-00:00:08,080 --> 00:00:13,045
+00:00:08,080 --> 00:00:13,103
 Imagina una lista de códigos de producto en la columna A y precios en la C.
 
 4
-00:00:13,340 --> 00:00:18,490
+00:00:13,340 --> 00:00:18,502
 Haz clic en la celda del precio, escribe igual BUSCARX y abre el paréntesis.
 
 5
-00:00:20,140 --> 00:00:23,053
+00:00:20,140 --> 00:00:23,004
 Primero, elige el código que buscas.
 
 6
@@ -23,26 +23,26 @@ Primero, elige el código que buscas.
 Segundo, selecciona la columna de códigos.
 
 7
-00:00:26,780 --> 00:00:29,790
+00:00:26,780 --> 00:00:29,793
 Tercero, selecciona la columna de precios.
 
 8
-00:00:30,520 --> 00:00:33,327
+00:00:30,520 --> 00:00:33,289
 Cierra el paréntesis y pulsa Enter.
 
 9
-00:00:33,700 --> 00:00:36,623
+00:00:33,700 --> 00:00:36,622
 Eso es todo, sin contar columnas.
 
 10
-00:00:37,160 --> 00:00:47,811
+00:00:37,160 --> 00:00:47,886
 Si el código no existe, agrega un cuarto argumento, como comillas, no encontrado, comillas, y nunca más verás ese feo error #N/D.
 
 11
-00:00:47,960 --> 00:00:54,027
+00:00:47,960 --> 00:00:54,007
 Consejo: BUSCARX busca en ambas direcciones, así que tus columnas pueden ir en cualquier orden.
 
 12
-00:00:55,140 --> 00:00:59,154
+00:00:55,140 --> 00:00:59,049
 Si te ahorré tiempo, suscríbete y nos vemos en el próximo libro.
 

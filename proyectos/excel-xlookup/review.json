@@ -812,7 +812,7 @@
    "kind": "segment",
    "start": 3.56,
    "end": 6.94,
-   "en": "Today we're replacing VLOOKUP with SLOOKUP in under a minute.",
+   "en": "Today we're replacing VLOOKUP with XLOOKUP in under a minute.",
    "max_chars": 66,
    "raw": "Hoy vamos a reemplazar BUSCARV por SLOOKUP en menos de un minuto.",
    "proposed": "Hoy cambiamos BUSCARV por BUSCARX en menos de un minuto.",
@@ -824,8 +824,17 @@
      "at": "2026-12-01T18:47:47",
      "by": "Jeremy",
      "approved": true
+    },
+    {
+     "at": "2026-12-02T07:02:01",
+     "by": "Claude (corrección pedida por Jeremy en el chat, 2026-12-02)",
+     "en": {
+      "from": "Today we're replacing VLOOKUP with SLOOKUP in under a minute.",
+      "to": "Today we're replacing VLOOKUP with XLOOKUP in under a minute."
+     }
     }
-   ]
+   ],
+   "en_asr": "Today we're replacing VLOOKUP with SLOOKUP in under a minute."
   },
   {
    "i": 2,
@@ -852,7 +861,7 @@
    "kind": "segment",
    "start": 13.34,
    "end": 18.94,
-   "en": "Click the cell where you want the price, type equals SLOOKUP, and open the parenthesis.",
+   "en": "Click the cell where you want the price, type equals XLOOKUP, and open the parenthesis.",
    "max_chars": 100,
    "raw": "Haz clic en la celda donde quieres el precio, escribe igual SLOOKUP y abre el paréntesis.",
    "proposed": "Haz clic en la celda del precio, escribe igual BUSCARX y abre el paréntesis.",
@@ -864,8 +873,17 @@
      "at": "2026-12-01T18:46:55",
      "by": "Jeremy",
      "approved": true
+    },
+    {
+     "at": "2026-12-02T07:02:01",
+     "by": "Claude (corrección pedida por Jeremy en el chat, 2026-12-02)",
+     "en": {
+      "from": "Click the cell where you want the price, type equals SLOOKUP, and open the parenthesis.",
+      "to": "Click the cell where you want the price, type equals XLOOKUP, and open the parenthesis."
+     }
     }
-   ]
+   ],
+   "en_asr": "Click the cell where you want the price, type equals SLOOKUP, and open the parenthesis."
   },
   {
    "i": 4,
@@ -992,7 +1010,7 @@
    "kind": "segment",
    "start": 47.96,
    "end": 54.08,
-   "en": "Pro tip, SLOOKUP works left to right and right to left, so your columns can be in any order.",
+   "en": "Pro tip, XLOOKUP works left to right and right to left, so your columns can be in any order.",
    "max_chars": 106,
    "raw": "Consejo profesional: SLOOKUP funciona de izquierda a derecha y de derecha a izquierda, así que tus columnas pueden estar en cualquier orden.",
    "proposed": "Consejo: BUSCARX busca en ambas direcciones, así que tus columnas pueden ir en cualquier orden.",
@@ -1004,8 +1022,17 @@
      "at": "2026-12-01T18:47:34",
      "by": "Jeremy",
      "approved": true
+    },
+    {
+     "at": "2026-12-02T07:02:01",
+     "by": "Claude (corrección pedida por Jeremy en el chat, 2026-12-02)",
+     "en": {
+      "from": "Pro tip, SLOOKUP works left to right and right to left, so your columns can be in any order.",
+      "to": "Pro tip, XLOOKUP works left to right and right to left, so your columns can be in any order."
+     }
     }
-   ]
+   ],
+   "en_asr": "Pro tip, SLOOKUP works left to right and right to left, so your columns can be in any order."
   },
   {
    "i": 11,
@@ -1050,13 +1077,27 @@
    "en": "",
    "raw": "",
    "proposed": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/A. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
-   "es": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/A. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
+   "es": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/D. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
    "approved": true,
    "comment": "",
    "log": [
     {
      "at": "2026-12-01T18:47:37",
      "by": "Jeremy",
+     "approved": true
+    },
+    {
+     "at": "2026-12-02T07:02:01",
+     "by": "Claude (corrección pedida por Jeremy en el chat, 2026-12-02)",
+     "es": {
+      "from": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/A. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas.",
+      "to": "Aprende a usar BUSCARX para encontrar precios a partir de códigos de producto sin contar columnas y sin ver el molesto error #N/D. Además, descubre cómo buscar de izquierda a derecha y de derecha a izquierda, sin importar el orden de tus columnas."
+     },
+     "approval_reset": true
+    },
+    {
+     "at": "2026-12-02T07:05:10",
+     "by": "Jeremy (aprobado en el chat el 2026-12-02; registrado por Claude)",
      "approved": true
     }
    ]
