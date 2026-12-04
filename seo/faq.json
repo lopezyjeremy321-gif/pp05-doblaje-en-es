@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "¿Cuánto cuesta doblar un video de YouTube del inglés al español con revisión nativa?",
+      "a": "Desde US$5 por minuto de video, o paquetes mensuales desde US$300. La muestra de 60 segundos es gratis."
+    },
+    {
+      "q": "¿Qué recibo exactamente cuando doblas mi curso en inglés al español?",
+      "a": "La pista de audio lista para la función multilenguaje de YouTube, subtítulos SRT/VTT y título, descripción y miniatura en español. El texto dibujado dentro del video sigue en inglés, aunque se puede rehacer como extra."
+    },
+    {
+      "q": "¿En qué se diferencia de usar el doblaje automático con IA sin revisión?",
+      "a": "Un hispanohablante nativo revisa cada frase y sin el 100 % aprobado el sistema no graba. En la demo, la IA sin revisar tradujo el nombre del canal, puso funciones de Excel que no existen en español y dejó 2 de 12 frases sin caber en el tiempo; la versión revisada, 0."
+    },
+    {
+      "q": "¿Qué necesito enviarte para empezar el doblaje de mi canal?",
+      "a": "El video, el consentimiento de derechos y de voz firmado, y los datos para armar tu glosario: nombre del canal, productos, funciones y tono."
+    },
+    {
+      "q": "¿Puedes clonar mi voz o doblar videos de otros canales?",
+      "a": "Nunca clono una voz sin permiso escrito del dueño y nunca doblo contenido sin derechos. Por eso el primer paso es firmar el consentimiento de derechos y de voz."
+    },
+    {
+      "q": "¿Haces doblaje a otros idiomas además del español?",
+      "a": "No, solo de inglés a español."
+    }
+  ],
+  "/en/": [
+    {
+      "q": "How much does it cost to dub a YouTube video from English to Spanish with native review?",
+      "a": "From US$5 per video minute, or monthly packages from US$300. The 60-second sample is free."
+    },
+    {
+      "q": "What exactly do I get when you dub my English course into Spanish?",
+      "a": "An audio track ready for YouTube multi-language audio, SRT/VTT subtitles, and a Spanish title, description and thumbnail text. Text drawn inside the video stays in English, though it can be redone as an extra."
+    },
+    {
+      "q": "How is this different from unreviewed AI auto-dubbing?",
+      "a": "A native Spanish speaker reviews every line, and without 100% approval the system won't record. In the demo, unreviewed AI translated the channel name, used Excel function names that don't exist in Spanish and left 2 of 12 lines too long for their slot; the reviewed version left 0."
+    },
+    {
+      "q": "What do I need to send you to start dubbing my channel?",
+      "a": "The video, a signed rights and voice consent, and the details for your glossary: channel name, products, functions and tone."
+    },
+    {
+      "q": "Can you clone my voice or dub videos from other channels?",
+      "a": "I never clone a voice without the owner's written permission, and never dub content without rights. That is why the first step is signing the rights and voice consent."
+    },
+    {
+      "q": "Do you dub into languages other than Spanish?",
+      "a": "No, English to Spanish only."
+    }
+  ]
+}
