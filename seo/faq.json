@@ -23,6 +23,182 @@
     {
       "q": "¿Haces doblaje a otros idiomas además del español?",
       "a": "No, solo de inglés a español."
+    },
+    {
+      "q": "¿Necesito abrir un canal aparte en español para doblar mis videos de YouTube?",
+      "a": "No necesariamente. La pista que entrego está pensada para la función de audio multilenguaje de YouTube, que añade el español como otro idioma del mismo video, si tu canal tiene esa función disponible."
+    },
+    {
+      "q": "¿A qué volumen queda la pista doblada y qué significa -14 LUFS?",
+      "a": "La pista se normaliza a -14 LUFS integrados en dos pasadas; en la demo midió -14,0. LUFS mide el volumen percibido, y -14 es un objetivo habitual para que la pista no suene ni más baja ni más alta que el original."
+    },
+    {
+      "q": "¿Los subtítulos en español quedan sincronizados con la voz doblada?",
+      "a": "Sí. En la demo, el desfase entre subtítulo y voz en las 12 frases tuvo una mediana de 15 ms y un máximo de 38 ms, con una meta de 150 ms o menos."
+    },
+    {
+      "q": "¿Qué es el glosario del cliente y para qué sirve en un doblaje?",
+      "a": "Es la lista de cómo va cada término: qué no se traduce, como el nombre del canal, y cómo se llaman las funciones en español. En la demo, la versión revisada dijo bien 5 de 5 términos del glosario y la IA sin revisar, 2 de 5."
+    },
+    {
+      "q": "¿Por qué la IA traduce mal los nombres de funciones de Excel al doblar un tutorial?",
+      "a": "Porque traduce palabra por palabra y puede inventar nombres que no existen, como SLOOKUP. En Excel en español XLOOKUP es BUSCARX y VLOOKUP es BUSCARV, y el glosario fija esos nombres antes de la revisión."
+    },
+    {
+      "q": "¿Qué pasa si una frase en español es más larga que la original en inglés?",
+      "a": "Se reescribe más corta para que quepa, con una meta de unos 15 caracteres por segundo, y la voz solo se acelera hasta 1,15×. En la demo, la versión revisada aceleró 2 de 12 frases y ninguna se pasó del tiempo."
+    },
+    {
+      "q": "¿Por qué al doblar del inglés al español no basta con acelerar la voz?",
+      "a": "El español suele necesitar más sílabas para decir lo mismo, y acelerar mucho suena forzado. Por eso la traducción propuesta ya se ajusta al tiempo de cada frase y el revisor acorta donde hace falta."
+    },
+    {
+      "q": "¿Qué voz se usa en el doblaje: sintética o clonada?",
+      "a": "En la demo se usó Piper es_MX-ald-medium, una voz abierta que no imita a nadie. El consentimiento te deja elegir entre voz sintética de catálogo o una clonada de tu voz, esta última solo con tu permiso escrito."
+    },
+    {
+      "q": "¿Qué pasa con mi voz clonada si después retiro el permiso?",
+      "a": "Puedes retirarlo por escrito cuando quieras; desde ese día no se crean audios nuevos y el modelo de voz se borra en 7 días. La clonación solo se usa para los videos y el cliente indicados."
+    },
+    {
+      "q": "¿Puedo pedir el doblaje en español de España o con voz femenina?",
+      "a": "El glosario ya recoge la variante y el tipo de hablante, pero la demo usa español latino neutro con una voz de México. Ofrecer español de España y voz femenina según el hablante figura como pendiente."
+    },
+    {
+      "q": "¿Cómo funciona la revisión del doblaje frase por frase?",
+      "a": "Una pantalla muestra por frase el audio original, el inglés editable, la traducción cruda, la propuesta, el español final y un contador de caracteres que caben. Si se edita una frase ya aprobada, pierde su aprobación."
+    },
+    {
+      "q": "¿Recibo prueba de que una persona revisó cada frase del doblaje?",
+      "a": "Sí. Recibes el registro de aprobaciones, con quién aprobó cada pieza y cuándo."
+    },
+    {
+      "q": "¿Quién revisa la traducción antes de grabar el doblaje?",
+      "a": "Jeremy, hispanohablante nativo. En la demo aprobó las 15 piezas: las 12 frases, el título, la descripción y el texto de la miniatura."
+    },
+    {
+      "q": "¿Qué pasa si el reconocimiento de voz entiende mal una palabra en inglés?",
+      "a": "Se corrige a mano. En la demo oyó SLOOKUP en vez de XLOOKUP; la traducción salió bien gracias al glosario, y la transcripción se corrigió después dejando el texto original en el registro."
+    },
+    {
+      "q": "¿Necesito enviar la voz y la música por separado para el doblaje?",
+      "a": "Ayuda mucho: el video de la demo ya traía voz y fondo por separado. La separación automática de voz y fondo para videos con audio mezclado está pendiente."
+    },
+    {
+      "q": "¿El título y la descripción en español también pasan por revisión?",
+      "a": "Sí, cuentan como piezas aparte que también se aprueban. En la demo la descripción tuvo una edición, de #N/A a #N/D, y se volvió a aprobar antes de grabar."
+    },
+    {
+      "q": "¿El tutorial de Excel de la demo es de un canal real?",
+      "a": "No. El tutorial y el canal Spreadsheet Shortcuts son ficticios y se hicieron aquí, con voz sintética, música generada e imágenes dibujadas, para no usar contenido ajeno."
+    },
+    {
+      "q": "¿Por qué #N/D suena raro en la voz sintética de la demo?",
+      "a": "Es difícil de leer para una voz sintética: de 14 formas probadas, solo numeral, letra ene, barra, letra de se entiende, y obliga a acelerar esa frase 1,10×. En una entrega real lo grabaría con otra voz."
+    },
+    {
+      "q": "¿Cómo se evita que la voz pronuncie mal un término como BUSCARX?",
+      "a": "El glosario tiene una tabla de pronunciación que cambia solo lo que dice la voz, por ejemplo buscar equis; los subtítulos conservan la forma escrita aprobada."
+    },
+    {
+      "q": "¿Sirve este doblaje para cursos técnicos y tutoriales de software?",
+      "a": "Sí, es el caso de la demo: un tutorial de Excel. El glosario está pensado justo para nombres de funciones, menús, productos y términos técnicos tal como aparecen en el programa en español."
+    },
+    {
+      "q": "¿Vale la pena doblar mi curso al español si ya tiene subtítulos?",
+      "a": "Los subtítulos sirven a quien quiere leer; una pista en español permite seguir el curso solo escuchando. No prometo suscriptores, vistas ni ingresos: eso depende de tu contenido y tu audiencia."
+    },
+    {
+      "q": "¿Publicas tú la pista doblada en mi canal de YouTube?",
+      "a": "No. Tú decides si publicas la pista y dónde; yo no publico nada en tus cuentas."
+    },
+    {
+      "q": "¿Qué pasa con mis videos y archivos cuando termina el doblaje?",
+      "a": "Se guardan solo mientras dura el trabajo y se borran a los 30 días de la entrega, salvo que pidas otra cosa."
+    },
+    {
+      "q": "¿Cuánto costaría doblar un curso de dos horas del inglés al español?",
+      "a": "A partir de US$5 por minuto, un curso de 120 minutos parte de US$600. El precio final, el alcance y el plazo se fijan en una propuesta escrita antes de empezar."
+    },
+    {
+      "q": "¿Qué herramientas de IA usa el sistema de doblaje?",
+      "a": "Whisper small en local para transcribir el inglés, Claude para proponer la traducción con tu glosario y tu tono, y Piper para la voz en español. Ninguna frase se graba sin aprobación humana."
+    },
+    {
+      "q": "¿El audio de mi video se sube a algún servicio de IA?",
+      "a": "La transcripción se hace en local con Whisper. El texto en inglés sí se envía a Claude para proponer la traducción, y la voz en español se genera en local con Piper."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la traducción cruda y la propuesta?",
+      "a": "La cruda es la traducción automática directa, sin glosario ni límite de tiempo, como un auto-doblaje. La propuesta usa tu glosario, tu tono y unos 15 caracteres por segundo, y es la que revisa una persona."
+    },
+    {
+      "q": "¿El código del sistema de doblaje es abierto?",
+      "a": "Sí, está publicado en GitHub con licencia MIT, junto con las plantillas de consentimiento y de glosario."
+    },
+    {
+      "q": "¿Puedo elegir si el doblaje me trata de tú o de usted?",
+      "a": "Sí. El tono va en tu glosario, por ejemplo cercano con tuteo o formal con usted, y la traducción propuesta lo sigue antes de la revisión."
+    },
+    {
+      "q": "¿Cómo se midió la sincronía entre subtítulos y voz en la demo?",
+      "a": "Se midió el inicio de cada frase por la energía del audio, con una mediana de 15 ms. Como comprobación independiente se midió también con Whisper: mediana de 220 ms, dentro del margen propio de Whisper de unos 200 ms."
+    },
+    {
+      "q": "¿Qué pasa si quiero cambiar una frase que ya estaba aprobada?",
+      "a": "Al editarla pierde su aprobación, y el sistema no graba hasta que se vuelva a aprobar."
+    },
+    {
+      "q": "¿Necesito un abogado para firmar el consentimiento de voz y derechos?",
+      "a": "La plantilla no es asesoría legal; lo recomendable es que la revise un abogado de tu jurisdicción antes de usarla."
+    },
+    {
+      "q": "¿Qué pasa si mi curso usa música o imágenes de terceros?",
+      "a": "En el consentimiento declaras que eres dueño de los videos o tienes permiso escrito para autorizar versiones traducidas, incluidas la música y las imágenes. Sin esos derechos no se dobla."
+    },
+    {
+      "q": "¿Puedo cancelar un paquete mensual de doblaje?",
+      "a": "Sí, los planes mensuales se cancelan con 30 días de aviso y no se reembolsan los meses ya cursados. Si cancelas un trabajo antes de empezar, se devuelve lo pagado menos las comisiones del procesador."
+    },
+    {
+      "q": "¿Cómo agendo una llamada y en qué zona horaria trabajas?",
+      "a": "Agenda 15 minutos desde la página o escribe a jeremy@jeiperdservices.com. Trabajo desde la República Dominicana, UTC-4."
+    },
+    {
+      "q": "¿De quién es la pista doblada una vez entregada?",
+      "a": "Al pagar por completo, los entregables hechos para ti son tuyos. Las herramientas y métodos propios siguen siendo míos, y el código abierto mantiene su licencia."
+    },
+    {
+      "q": "¿Sirve para una academia online con muchos cursos en inglés?",
+      "a": "Sí, el servicio es para creadores y academias en inglés que quieren audiencia hispana. Para volumen hay paquetes mensuales desde US$300."
+    },
+    {
+      "q": "¿Cómo sé si la traducción revisada suena natural antes de contratar?",
+      "a": "En la página puedes escuchar el mismo tutorial en tres versiones: el original en inglés, la IA sin revisar y la versión revisada y aprobada."
+    },
+    {
+      "q": "¿Qué errores típicos comete un auto-doblaje con IA en un tutorial?",
+      "a": "En la demo: traducir el nombre del canal, inventar nombres de funciones, decir mal el nombre de un error de Excel y dejar frases demasiado largas para su tiempo. Todos se detectaron con reglas sobre los textos, no a ojo."
+    },
+    {
+      "q": "¿La voz doblada se mezcla con la música original del video?",
+      "a": "Sí. La voz en español se mezcla con el fondo original y recibes la pista de audio aparte en m4a; el sistema también genera el video doblado completo."
+    },
+    {
+      "q": "¿Cuántas piezas se revisan en un video corto?",
+      "a": "En la demo de 61 segundos fueron 15: las 12 frases más el título, la descripción y el texto de la miniatura."
+    },
+    {
+      "q": "¿Qué pruebas automáticas tiene el sistema de doblaje?",
+      "a": "Catorce pruebas que cubren el candado de aprobación, la bitácora, la pronunciación, el contraste de la página y los archivos SRT y VTT."
+    },
+    {
+      "q": "¿Cómo se paga el doblaje?",
+      "a": "Los precios están en dólares estadounidenses y los pagos en línea los procesa Creem como comerciante registrado. Si un trabajo pide depósito, el resto se paga a la entrega."
+    },
+    {
+      "q": "¿El doblaje cambia la duración o el montaje de mi video?",
+      "a": "No. Cada frase en español se ajusta al hueco que ocupa en el original, así que el video doblado sigue el mismo montaje."
     }
   ],
   "/en/": [
@@ -49,6 +225,182 @@
     {
       "q": "Do you dub into languages other than Spanish?",
       "a": "No, English to Spanish only."
+    },
+    {
+      "q": "Do I need a separate Spanish channel to dub my YouTube videos?",
+      "a": "Not necessarily. The track I deliver is made for YouTube's multi-language audio feature, which adds Spanish as another language on the same video, if that feature is available on your channel."
+    },
+    {
+      "q": "How loud is the dubbed track, and what does -14 LUFS mean?",
+      "a": "The track is normalized to -14 LUFS integrated in two passes; in the demo it measured -14.0. LUFS measures perceived loudness, and -14 is a common target so the track sounds neither quieter nor louder than the original."
+    },
+    {
+      "q": "Are the Spanish subtitles in sync with the dubbed voice?",
+      "a": "Yes. In the demo, the offset between subtitle and voice across 12 lines had a median of 15 ms and a maximum of 38 ms, against a target of 150 ms or less."
+    },
+    {
+      "q": "What is the client glossary, and what does it do in a dub?",
+      "a": "It is the list of how each term goes: what stays untranslated, like the channel name, and what functions are called in Spanish. In the demo, the reviewed version said 5 of 5 glossary terms right and unreviewed AI 2 of 5."
+    },
+    {
+      "q": "Why does AI mistranslate Excel function names when dubbing a tutorial?",
+      "a": "It translates word by word and can invent names that don't exist, such as SLOOKUP. In Spanish Excel, XLOOKUP is BUSCARX and VLOOKUP is BUSCARV, and the glossary locks those names before review."
+    },
+    {
+      "q": "What happens when a Spanish line is longer than the English original?",
+      "a": "It is rewritten shorter to fit, aiming at about 15 characters per second, and the voice is only sped up to 1.15x. In the demo, the reviewed version sped up 2 of 12 lines and none ran over."
+    },
+    {
+      "q": "Why isn't speeding up the voice enough when dubbing English into Spanish?",
+      "a": "Spanish often needs more syllables to say the same thing, and heavy speed-up sounds rushed. So the proposed translation is already fitted to each line's timing and the reviewer shortens where needed."
+    },
+    {
+      "q": "Is the dubbing voice synthetic or a clone of mine?",
+      "a": "The demo used Piper es_MX-ald-medium, an open voice that imitates no one. The consent form lets you choose a stock synthetic voice or a clone of your own voice, the latter only with your written permission."
+    },
+    {
+      "q": "What happens to my cloned voice if I withdraw permission later?",
+      "a": "You can withdraw it in writing at any time; from that day no new audio is made and the voice model is deleted within 7 days. Cloning is only used for the listed videos and client."
+    },
+    {
+      "q": "Can I get the dub in Castilian Spanish or with a female voice?",
+      "a": "The glossary already records the variant and the speaker type, but the demo uses neutral Latin American Spanish with a Mexican voice. Offering Spain Spanish and a female voice to match the speaker is listed as pending."
+    },
+    {
+      "q": "How does the line-by-line review of the dub work?",
+      "a": "A screen shows, for each line, the original audio, editable English, the raw translation, the proposal, the final Spanish and a counter of characters that fit. Editing an approved line removes its approval."
+    },
+    {
+      "q": "Do I get proof that a person reviewed every line of the dub?",
+      "a": "Yes. You receive the approval log, showing who approved each piece and when."
+    },
+    {
+      "q": "Who reviews the translation before the dub is recorded?",
+      "a": "Jeremy, a native Spanish speaker. In the demo he approved all 15 pieces: the 12 lines, the title, the description and the thumbnail text."
+    },
+    {
+      "q": "What if speech recognition mishears a word in the English audio?",
+      "a": "It is corrected by hand. In the demo it heard SLOOKUP instead of XLOOKUP; the translation still came out right thanks to the glossary, and the transcript was fixed later with the original text kept in the log."
+    },
+    {
+      "q": "Do I need to send voice and music as separate tracks for dubbing?",
+      "a": "It helps a lot: the demo video already had voice and background apart. Automatic separation of voice and background for videos with mixed audio is still pending."
+    },
+    {
+      "q": "Are the Spanish title and description reviewed as well?",
+      "a": "Yes, they are separate pieces that also need approval. In the demo the description had one edit, from #N/A to #N/D, and was approved again before recording."
+    },
+    {
+      "q": "Is the Excel tutorial in the demo from a real channel?",
+      "a": "No. The tutorial and the Spreadsheet Shortcuts channel are fictional and were made here, with a synthetic voice, generated music and drawn images, to avoid using anyone else's content."
+    },
+    {
+      "q": "Why does #N/D sound odd in the demo's synthetic voice?",
+      "a": "It is hard for a synthetic voice to read: of 14 versions tried, only one spelled-out reading was understandable, and it forces that line to speed up 1.10x. In a real delivery I would record it with another voice."
+    },
+    {
+      "q": "How do you stop the voice from mispronouncing a term like BUSCARX?",
+      "a": "The glossary has a pronunciation table that changes only what the voice says, for example buscar equis, while the subtitles keep the approved written form."
+    },
+    {
+      "q": "Does this dubbing work for technical courses and software tutorials?",
+      "a": "Yes, that is the demo case: an Excel tutorial. The glossary is built for function names, menus, products and technical terms as they appear in the Spanish version of the software."
+    },
+    {
+      "q": "Is dubbing my course into Spanish worth it if it already has subtitles?",
+      "a": "Subtitles serve people who want to read; a Spanish audio track lets them follow the course just by listening. I don't promise subscribers, views or revenue, since that depends on your content and audience."
+    },
+    {
+      "q": "Do you publish the dubbed track on my YouTube channel?",
+      "a": "No. You decide whether and where to publish the track; I never post anything to your accounts."
+    },
+    {
+      "q": "What happens to my videos and files after the dub is finished?",
+      "a": "They are kept only while the work lasts and deleted 30 days after delivery, unless you ask otherwise."
+    },
+    {
+      "q": "How much would it cost to dub a two-hour course from English to Spanish?",
+      "a": "At from US$5 per minute, a 120-minute course starts at US$600. The final price, scope and timeline are set in a written proposal before work starts."
+    },
+    {
+      "q": "Which AI tools does the dubbing pipeline use?",
+      "a": "Whisper small, run locally, to transcribe the English; Claude to propose the translation with your glossary and tone; and Piper for the Spanish voice. No line is recorded without human approval."
+    },
+    {
+      "q": "Is my video's audio uploaded to an AI service?",
+      "a": "Transcription runs locally with Whisper. The English text is sent to Claude to propose the translation, and the Spanish voice is generated locally with Piper."
+    },
+    {
+      "q": "What is the difference between the raw translation and the proposed one?",
+      "a": "The raw one is a direct machine translation with no glossary or time limit, like auto-dubbing. The proposal uses your glossary, your tone and about 15 characters per second, and it is what a person reviews."
+    },
+    {
+      "q": "Is the dubbing pipeline open source?",
+      "a": "Yes, it is on GitHub under the MIT license, along with the consent and glossary templates."
+    },
+    {
+      "q": "Can I choose whether the Spanish dub uses informal tú or formal usted?",
+      "a": "Yes. Tone goes in your glossary, for example friendly with tú or formal with usted, and the proposed translation follows it before review."
+    },
+    {
+      "q": "How was subtitle-to-voice sync measured in the demo?",
+      "a": "The start of each line was detected from the audio energy, giving a 15 ms median. As an independent check it was also measured with Whisper: a 220 ms median, within Whisper's own margin of about 200 ms."
+    },
+    {
+      "q": "What if I want to change a line that was already approved?",
+      "a": "Editing it removes its approval, and the system won't record until it is approved again."
+    },
+    {
+      "q": "Do I need a lawyer to sign the voice and rights consent?",
+      "a": "The template is not legal advice; it is a good idea to have a lawyer in your jurisdiction review it before you use it."
+    },
+    {
+      "q": "What if my course uses third-party music or images?",
+      "a": "In the consent you state that you own the videos or have written permission to authorize translated versions, including music and images. Without those rights there is no dub."
+    },
+    {
+      "q": "Can I cancel a monthly dubbing package?",
+      "a": "Yes. Monthly plans cancel with 30 days' notice, and months already started are not refunded. If you cancel a job before work starts, you get back what you paid minus processor fees."
+    },
+    {
+      "q": "How do I book a call, and what time zone do you work in?",
+      "a": "Book 15 minutes from the page or write to jeremy@jeiperdservices.com. I work from the Dominican Republic, UTC-4."
+    },
+    {
+      "q": "Who owns the dubbed track once it is delivered?",
+      "a": "Once paid in full, the deliverables made for you are yours. My own tools and methods stay mine, and the open-source code keeps its license."
+    },
+    {
+      "q": "Does this work for an online academy with many English courses?",
+      "a": "Yes. The service is for English-language creators and academies that want a Hispanic audience, and monthly packages from US$300 cover volume."
+    },
+    {
+      "q": "How can I tell if the reviewed translation sounds natural before hiring you?",
+      "a": "The page lets you hear the same tutorial in three versions: the English original, unreviewed AI and the reviewed, approved version."
+    },
+    {
+      "q": "What mistakes does AI auto-dubbing typically make in a tutorial?",
+      "a": "In the demo: translating the channel name, inventing function names, getting an Excel error name wrong and leaving lines too long for their slot. All were caught with rules on the actual text, not by eye."
+    },
+    {
+      "q": "Is the dubbed voice mixed with the video's original music?",
+      "a": "Yes. The Spanish voice is mixed with the original background, you get the audio track separately as m4a, and the pipeline also renders the full dubbed video."
+    },
+    {
+      "q": "How many pieces get reviewed in a short video?",
+      "a": "In the 61-second demo there were 15: the 12 lines plus the title, the description and the thumbnail text."
+    },
+    {
+      "q": "What automated tests does the dubbing pipeline have?",
+      "a": "Fourteen tests covering the approval lock, the log, pronunciation, page contrast and the SRT and VTT files."
+    },
+    {
+      "q": "How do I pay for the dubbing?",
+      "a": "Prices are in US dollars, and online payments are processed by Creem as merchant of record. When a job asks for a deposit, the balance is due on delivery."
+    },
+    {
+      "q": "Will the dub change the length or the edit of my video?",
+      "a": "No. Each Spanish line is fitted to the slot it fills in the original, so the dubbed video keeps the same edit."
     }
   ]
 }
