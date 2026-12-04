@@ -45,10 +45,10 @@ LABEL = {
 
 T = {
     "es": {
-        "lang": "es", "other": "/en/", "other_label": "English", "title": "Doblaje de inglés a español revisado por un nativo · PP05",
-        "desc": "Pipeline de doblaje EN→ES con glosario por cliente, revisión humana frase por frase, pista de audio para YouTube a -14 LUFS y subtítulos sincronizados.",
-        "skip": "Saltar al contenido", "tag": "PP05 · Doblaje EN→ES",
-        "h1": "Tu curso en inglés, <em>en español que suena a persona</em>.",
+        "lang": "es", "other": "/en/", "other_label": "English", "title": "Doblaje inglés a español para cursos y YouTube | Jeiperd",
+        "desc": "Doblaje de inglés a español para cursos: borrador con IA, cada frase revisada por un nativo, pista para YouTube y subtítulos. Pide una muestra de 60 s.",
+        "skip": "Saltar al contenido", "tag": "PP05 · Doblaje EN-ES",
+        "h1": "Doblaje de inglés a español para cursos y YouTube, revisado por un nativo",
         "hero": "Para creadores y academias en inglés que quieren audiencia hispana. La IA hace el primer borrador; un hispanohablante nativo revisa cada frase antes de grabar. Entrego la pista de audio lista para la función multilenguaje de YouTube, los subtítulos y el título y la descripción en español.",
         "cta": "Pide una muestra de 60 segundos",
         "cmp_h": "Escucha la diferencia", "cmp_p": "El mismo tutorial de 61 segundos en tres versiones. El video y el canal son una demo hecha aquí, con voz sintética, para no usar contenido ajeno.",
@@ -75,10 +75,10 @@ T = {
                    "Al reconocer el audio en inglés, el sistema oyó “SLOOKUP” en vez de XLOOKUP. La traducción propuesta salió bien gracias al glosario; la transcripción en inglés se corrigió después a mano (el original queda en el registro)."],
     },
     "en": {
-        "lang": "en", "other": "/", "other_label": "Español", "title": "English-to-Spanish dubbing reviewed by a native speaker · PP05",
-        "desc": "EN→ES dubbing pipeline with a per-client glossary, line-by-line human review, a YouTube-ready audio track at -14 LUFS and synced subtitles.",
-        "skip": "Skip to content", "tag": "PP05 · EN→ES dubbing",
-        "h1": "Your English course, <em>in Spanish that sounds human</em>.",
+        "lang": "en", "other": "/", "other_label": "Español", "title": "English to Spanish dubbing for course creators | Jeiperd",
+        "desc": "English to Spanish dubbing for course creators: AI draft, every line reviewed by a native speaker, YouTube audio track and subtitles. Ask for a sample.",
+        "skip": "Skip to content", "tag": "PP05 · EN-ES dubbing",
+        "h1": "English to Spanish dubbing for courses and YouTube, reviewed by a native speaker",
         "hero": "For English-speaking creators and course makers who want a Hispanic audience. AI writes the first draft; a native Spanish speaker reviews every line before anything is recorded. You get an audio track ready for YouTube multi-language audio, subtitles, and a Spanish title and description.",
         "cta": "Ask for a free 60-second sample",
         "cmp_h": "Hear the difference", "cmp_p": "The same 61-second tutorial in three versions. The video and channel are a demo made here with a synthetic voice, so no one else's content is used.",
@@ -165,7 +165,7 @@ def page(lang: str, review: dict, m: dict, gl: dict) -> str:
 <body>
 <a class="skip" href="#main">{E(t['skip'])}</a>
 <header class="hallmark">
-  <div class="bar"><span class="tag"><span class="dot" aria-hidden="true"></span>{E(t['tag'])}</span><a href="{t['other']}" hreflang="{'en' if lang == 'es' else 'es'}" lang="{'en' if lang == 'es' else 'es'}">{t['other_label']}</a></div>
+  <div class="bar"><span class="tag">{E(t['tag'])}</span><a href="{t['other']}" hreflang="{'en' if lang == 'es' else 'es'}" lang="{'en' if lang == 'es' else 'es'}">{t['other_label']}</a></div>
   <div class="hero">
     {WAVE}
     <h1>{t['h1']}</h1>
@@ -183,7 +183,7 @@ def page(lang: str, review: dict, m: dict, gl: dict) -> str:
 <section><div class="wrap"><h2>{E(t['how_h'])}</h2><ol class="steps">{''.join(f'<li>{E(s)}</li>' for s in t['steps'])}</ol>
 <p class="note">{E(t['note'])}</p>
 <h3>{E(t['price_h'])}</h3><p>{E(t['price'])}</p>
-<p><a class="cta" href="{CAL}">{'Agenda 15 minutos' if lang == 'es' else 'Book 15 minutes'}</a></p>
+<p><a class="link-sec" href="{CAL}">{'Agenda 15 minutos' if lang == 'es' else 'Book 15 minutes'}</a></p>
 <p>{t['docs'].format(r=REPO)}</p></div></section>
 </main>
 <footer><div class="wrap">{E(t['foot'])} · <a href="mailto:{MAIL}">{MAIL}</a></div></footer>

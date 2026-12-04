@@ -4,14 +4,14 @@
 
 /* capa 1: valores crudos */
 :root{
-  --paper-50:#f8f5ee;--paper-100:#efe9dc;--paper-300:#d8cfbc;
-  --ink-600:#4b4538;--ink-800:#2a261e;--ink-950:#16140f;
+  --paper-50:#f5f6f8;--paper-100:#e9ecf0;--paper-300:#cdd3db;
+  --ink-600:#474c55;--ink-800:#2a261e;--ink-950:#16140f;
   --rec-600:#b3401a;--rec-300:#f29a73;
   --tape-700:#1d5c57;--tape-200:#a9ddd6;
   --mark-700:#7a2a10;--mark-100:#fbe3d8;
   --ok-700:#1e6232;--ok-100:#dcf0e1;
 /* capa 2: semántica */
-  --bg:var(--paper-50);--surface:#fffdf8;--line:var(--paper-300);--text:var(--ink-950);--muted:var(--ink-600);
+  --bg:var(--paper-50);--surface:#ffffff;--line:var(--paper-300);--text:var(--ink-950);--muted:var(--ink-600);
   --accent:var(--rec-600);--accent-ink:#fff;--link:var(--tape-700);--focus:#1b48c4;
   --bad:var(--mark-700);--bad-bg:var(--mark-100);--good:var(--ok-700);--good-bg:var(--ok-100);
   --hero-bg:var(--ink-950);--hero-text:var(--paper-50);--hero-muted:#d6cfbf;--hero-accent:var(--rec-300);
@@ -41,7 +41,8 @@ h1,h2,h3{font-family:"Bricolage",Georgia,serif;font-weight:700;line-height:1.1;l
 .hallmark .dot{width:10px;height:10px;border-radius:50%;background:var(--hero-accent);box-shadow:0 0 0 4px rgba(242,154,115,.25)}
 .hallmark a{color:var(--hero-text)}
 .hero{padding:40px 16px 56px;max-width:1080px;margin:0 auto}
-.hero h1{font-size:clamp(2.1rem,5.5vw,3.8rem);margin:.2em 0 .3em;max-width:18ch}
+.link-sec{color:var(--link);font-weight:700;text-underline-offset:3px}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);margin:.2em 0 .3em;max-width:24ch}
 .hero h1 em{font-style:normal;color:var(--hero-accent)}
 .hero p{max-width:60ch;color:var(--hero-muted);margin:0 0 1em}
 .wave{display:block;width:100%;height:40px;color:var(--hero-accent);opacity:.9}

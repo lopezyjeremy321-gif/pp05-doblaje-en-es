@@ -1,6 +1,6 @@
 # PP05 · Doblaje EN→ES revisado por un nativo
 
-> EN→ES dubbing pipeline with a per-client glossary, line-by-line human review, a YouTube-ready audio track at -14 LUFS and synced subtitles.
+> English to Spanish dubbing for course creators: AI draft, every line reviewed by a native speaker, YouTube audio track and subtitles. Ask for a sample.
 
 - [Español](https://pp05-doblaje-en-es.vercel.app/)
 - [English](https://pp05-doblaje-en-es.vercel.app/en/)
